@@ -1,0 +1,11 @@
+SHA-256 hashes of the frozen Study 3 files, computed 2026-12-13 06:16 UTC before any Study 3 call.
+analyze_study3.py imports the frozen Study 2 module ../study2/analyze_study2.py (hash below); that module and make_items_study3.py are not in the public copy because they contain local file paths.
+
+3d78d7dcb777d8c80f7efa7afab644918700c0c63b51d0063481acd4637898ee  PREREGISTRATION.md
+6e865d8188f5f26a6a8e13df02ac5886065c4bc2fa769a66edccfed258e0933e  items_study3.csv
+43bf43ea5802f8ae7d17d5f93958022f0ec73cfae1a8458857275aec66310967  answer_keys_study3.csv
+481fd83b3d9f46bb9c864874b36cd05e4d22530e9a600ccac8052d6049089309  ewave_nigerian_check.csv
+146466b417efff5fba5fe22b886b212a453d966084da87481508a838f66744ef  make_items_study3.py
+33a53e1d4883a3e12e359a08f8d81dd8cf92acbea34ab30b2dbdcea58472f002  run_study3.py
+fd7a849fd92a9c3858c69781fff27de70ba1eb1462b3dbd14b0613f50a8fd4ce  analyze_study3.py
+75b48cb9a801a97cbe66390efc329bbfa5f1efbbaa81a4ec03ee8b5d50e8c9e1  ../study2/analyze_study2.py
